@@ -15,6 +15,8 @@ Nivel de control: **CC1** (DOC-09 §5).
 - `src/modules/drop_guard/`: validación de las órdenes de suelta de carga, con tests unitarios.
 - `msg/DropGuardStatus.msg` y su publicación por DDS (`dds_topics.yaml`).
 - Integración en el arranque y en las placas `sitl` y `fmu-v6c`.
+- Arreglo de la cola de temporizadores en POSIX (`drv_hrt.cpp`), adelantado de upstream (parte del commit `9b62a1701d`).
+  Solo afecta a la simulación: el autopiloto real (NuttX) usa otro código. Sobra al pasar a una versión de PX4 que ya lo traiga.
 
 ## Tags
 
